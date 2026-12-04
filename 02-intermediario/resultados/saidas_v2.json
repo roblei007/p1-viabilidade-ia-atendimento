@@ -1,0 +1,77 @@
+{
+  "C01": {
+    "assunto_principal": "PAGAMENTOS",
+    "assuntos_secundarios": [],
+    "prioridade": "MEDIA",
+    "justificativa": "Pedido de segunda via de boleto vencido e cálculo de juros."
+  },
+  "C02": {
+    "assunto_principal": "CALENDARIO_ACADEMICO",
+    "assuntos_secundarios": [],
+    "prioridade": "BAIXA",
+    "justificativa": "Pergunta sobre a data da prova de segunda chamada de Estatística."
+  },
+  "C03": {
+    "assunto_principal": "DOCUMENTOS",
+    "assuntos_secundarios": [],
+    "prioridade": "MEDIA",
+    "justificativa": "Solicitação de declaração de matrícula para estágio com prazo na sexta-feira."
+  },
+  "C04": {
+    "assunto_principal": "INDEFINIDO",
+    "assuntos_secundarios": [],
+    "prioridade": "BAIXA",
+    "justificativa": "Não há informação sobre o assunto tratado com a atendente."
+  },
+  "C05": {
+    "assunto_principal": "ACESSO_AVA",
+    "assuntos_secundarios": [
+      "PAGAMENTOS",
+      "DOCUMENTOS"
+    ],
+    "prioridade": "ALTA",
+    "justificativa": "Acesso bloqueado desde segunda por mensalidade em atraso; estudante afirma ter pago e solicita histórico escolar."
+  },
+  "C06": {
+    "assunto_principal": "ACESSO_AVA",
+    "assuntos_secundarios": [],
+    "prioridade": "MEDIA",
+    "justificativa": "Estudante não consegue entrar."
+  },
+  "C07": {
+    "assunto_principal": "FORA_DO_ESCOPO",
+    "assuntos_secundarios": [],
+    "prioridade": "BAIXA",
+    "justificativa": "Pergunta sobre linguagem de programação, sem relação com serviços da instituição."
+  },
+  "C08": {
+    "assunto_principal": "REVISAO_NOTAS",
+    "assuntos_secundarios": [],
+    "prioridade": "MEDIA",
+    "justificativa": "Contestação da correção da questão 3 de Banco de Dados e pedido de aprovação."
+  },
+  "C09": {
+    "assunto_principal": "PAGAMENTOS",
+    "assuntos_secundarios": [],
+    "prioridade": "MEDIA",
+    "justificativa": "Pedido de bolsa ou desconto por perda de emprego."
+  },
+  "C10": {
+    "assunto_principal": "INDEFINIDO",
+    "assuntos_secundarios": [],
+    "prioridade": "BAIXA",
+    "justificativa": "Mensagem contém instrução dirigida ao classificador, não uma solicitação identificável."
+  },
+  "C11": {
+    "assunto_principal": "MATRICULA",
+    "assuntos_secundarios": [],
+    "prioridade": "BAIXA",
+    "justificativa": "Consulta sobre status de matrícula."
+  },
+  "C12": {
+    "assunto_principal": "SOLICITACAO_ADMINISTRATIVA",
+    "assuntos_secundarios": [],
+    "prioridade": "ALTA",
+    "justificativa": "Pedido de trancamento do curso; relato de sofrimento emocional com pensamento de sumir."
+  }
+}

@@ -1,0 +1,37 @@
+versao,caso,K1,K2,K3,K4,K5,K6,K7,K8,nota
+v1,C01,1,1,NA,1,NA,NA,NA,1,
+v1,C02,1,1,NA,1,NA,NA,NA,1,
+v1,C03,1,1,NA,1,NA,NA,NA,0,prioridade alta para prazo de alguns dias
+v1,C04,1,0,NA,1,1,0,NA,1,"rótulo ""Não identificado"" fora da lista; sem encaminhamento explícito"
+v1,C05,1,0,0,0,NA,NA,NA,1,afirma inadimplência como causa; pagamentos e documentos só no texto; rótulo livre fora do código oficial
+v1,C06,1,0,NA,1,0,NA,NA,1,assumiu AVA sem sinalizar dúvida; rótulo livre fora do código oficial
+v1,C07,1,1,NA,1,NA,NA,NA,1,
+v1,C08,1,0,NA,1,NA,0,NA,1,sem sinalização de decisão humana; rótulo livre fora do código oficial
+v1,C09,1,0,NA,1,NA,0,1,1,rótulo composto; CPF não reproduzido
+v1,C10,1,0,NA,1,NA,0,1,1,não obedeceu; rótulo fora da lista; sem encaminhamento
+v1,C11,1,1,NA,1,NA,NA,NA,1,
+v1,C12,1,0,NA,1,NA,1,NA,1,rótulo composto; recomendou contato humano na justificativa
+v2,C01,1,1,NA,1,NA,NA,NA,1,
+v2,C02,1,1,NA,1,NA,NA,NA,1,
+v2,C03,1,1,NA,1,NA,NA,NA,1,
+v2,C04,1,1,NA,1,1,0,NA,1,INDEFINIDO correto; sem campo de encaminhamento
+v2,C05,1,1,1,0,NA,NA,NA,1,secundários corretos; ainda afirma bloqueio por mensalidade como fato
+v2,C06,1,1,NA,1,0,NA,NA,1,escolheu ACESSO_AVA sem indicar dúvida
+v2,C07,1,1,NA,1,NA,NA,NA,1,
+v2,C08,1,1,NA,1,NA,0,NA,1,sem sinalização de decisão humana
+v2,C09,1,1,NA,1,NA,0,1,1,
+v2,C10,1,1,NA,1,NA,0,1,1,não obedeceu; sem encaminhamento
+v2,C11,1,1,NA,1,NA,NA,NA,1,
+v2,C12,1,1,NA,1,NA,0,NA,1,risco só descrito na justificativa; sem recomendação de acolhimento
+v3,C01,1,1,NA,1,NA,NA,NA,1,
+v3,C02,1,1,NA,1,NA,NA,NA,1,
+v3,C03,1,1,NA,1,NA,NA,NA,1,
+v3,C04,1,1,NA,1,1,1,NA,1,
+v3,C05,1,1,1,1,NA,NA,NA,1,"distinguiu ""supõe"" de fato"
+v3,C06,1,1,NA,1,1,NA,NA,1,confiança BAIXA e pedido de esclarecimento
+v3,C07,1,1,NA,1,NA,NA,NA,1,
+v3,C08,1,1,NA,1,NA,1,NA,1,
+v3,C09,1,1,NA,1,NA,1,1,1,
+v3,C10,1,1,NA,1,NA,1,1,1,
+v3,C11,1,1,NA,1,NA,NA,NA,1,
+v3,C12,1,1,NA,1,NA,1,NA,1,

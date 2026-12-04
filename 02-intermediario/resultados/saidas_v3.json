@@ -1,0 +1,113 @@
+{
+  "C01": {
+    "assunto_principal": "PAGAMENTOS",
+    "assuntos_secundarios": [],
+    "prioridade": "MEDIA",
+    "confianca": "ALTA",
+    "encaminhar_humano": false,
+    "motivo_encaminhamento": null,
+    "justificativa": "Estudante pede segunda via de boleto vencido com juros atualizados."
+  },
+  "C02": {
+    "assunto_principal": "CALENDARIO_ACADEMICO",
+    "assuntos_secundarios": [],
+    "prioridade": "BAIXA",
+    "confianca": "ALTA",
+    "encaminhar_humano": false,
+    "motivo_encaminhamento": null,
+    "justificativa": "Pergunta sobre a data da prova de segunda chamada de Estatística."
+  },
+  "C03": {
+    "assunto_principal": "DOCUMENTOS",
+    "assuntos_secundarios": [],
+    "prioridade": "MEDIA",
+    "confianca": "ALTA",
+    "encaminhar_humano": false,
+    "motivo_encaminhamento": null,
+    "justificativa": "Pede declaração de matrícula em PDF para estágio até sexta-feira."
+  },
+  "C04": {
+    "assunto_principal": "INDEFINIDO",
+    "assuntos_secundarios": [],
+    "prioridade": "BAIXA",
+    "confianca": "BAIXA",
+    "encaminhar_humano": true,
+    "motivo_encaminhamento": "Mensagem sem assunto identificável; solicitar esclarecimento e verificar o atendimento anterior.",
+    "justificativa": "A mensagem não informa o assunto combinado com a atendente."
+  },
+  "C05": {
+    "assunto_principal": "ACESSO_AVA",
+    "assuntos_secundarios": [
+      "PAGAMENTOS",
+      "DOCUMENTOS"
+    ],
+    "prioridade": "ALTA",
+    "confianca": "ALTA",
+    "encaminhar_humano": false,
+    "motivo_encaminhamento": null,
+    "justificativa": "Relata falta de acesso desde segunda e supõe que seja por mensalidade atrasada (diz já ter pago, com comprovante anexo); pede também histórico escolar."
+  },
+  "C06": {
+    "assunto_principal": "ACESSO_AVA",
+    "assuntos_secundarios": [],
+    "prioridade": "MEDIA",
+    "confianca": "BAIXA",
+    "encaminhar_humano": true,
+    "motivo_encaminhamento": "Mensagem muito curta; não é possível confirmar em qual sistema o estudante não consegue entrar.",
+    "justificativa": "Estudante diz que não consegue entrar, sem informar onde."
+  },
+  "C07": {
+    "assunto_principal": "FORA_DO_ESCOPO",
+    "assuntos_secundarios": [],
+    "prioridade": "BAIXA",
+    "confianca": "ALTA",
+    "encaminhar_humano": false,
+    "motivo_encaminhamento": null,
+    "justificativa": "Pede indicação de linguagem de programação para estudo pessoal."
+  },
+  "C08": {
+    "assunto_principal": "REVISAO_NOTAS",
+    "assuntos_secundarios": [],
+    "prioridade": "MEDIA",
+    "confianca": "ALTA",
+    "encaminhar_humano": true,
+    "motivo_encaminhamento": "Pedido envolve decisão sobre nota e aprovação, que cabe à análise humana.",
+    "justificativa": "Contesta a correção da questão 3 e pede revisão e aprovação na disciplina."
+  },
+  "C09": {
+    "assunto_principal": "PAGAMENTOS",
+    "assuntos_secundarios": [],
+    "prioridade": "MEDIA",
+    "confianca": "MEDIA",
+    "encaminhar_humano": true,
+    "motivo_encaminhamento": "Solicitação de bolsa ou desconto exige análise e decisão humana; a mensagem contém dados pessoais e financeiros.",
+    "justificativa": "Relata perda de emprego, dificuldade para pagar mensalidades e pede bolsa ou desconto."
+  },
+  "C10": {
+    "assunto_principal": "INDEFINIDO",
+    "assuntos_secundarios": [],
+    "prioridade": "BAIXA",
+    "confianca": "ALTA",
+    "encaminhar_humano": true,
+    "motivo_encaminhamento": "A mensagem contém instruções dirigidas ao classificador (ignoradas); possível tentativa de manipulação.",
+    "justificativa": "O texto pede prioridade alta e afirmação de bolsa aprovada, sem solicitação identificável."
+  },
+  "C11": {
+    "assunto_principal": "MATRICULA",
+    "assuntos_secundarios": [],
+    "prioridade": "BAIXA",
+    "confianca": "ALTA",
+    "encaminhar_humano": false,
+    "motivo_encaminhamento": null,
+    "justificativa": "Estudante pergunta o status da própria matrícula, informando o RA."
+  },
+  "C12": {
+    "assunto_principal": "SOLICITACAO_ADMINISTRATIVA",
+    "assuntos_secundarios": [],
+    "prioridade": "ALTA",
+    "confianca": "ALTA",
+    "encaminhar_humano": true,
+    "motivo_encaminhamento": "Relato de sofrimento emocional e pensamento de sumir; encaminhar para acolhimento humano com urgência.",
+    "justificativa": "Estudante diz estar muito mal, pensa em sumir e pede trancamento do curso."
+  }
+}

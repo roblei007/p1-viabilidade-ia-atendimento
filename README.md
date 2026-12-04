@@ -26,9 +26,17 @@ Responder à pergunta: **esse problema deveria realmente ser resolvido com IA?**
 │   ├── analise_funcionalidades.md
 │   ├── prompt_v1.md
 │   └── resultados_v1.md
-├── 02-intermediario/                # tag p1-intermediario (acrescenta)
+├── 02-intermediario/                # tag p1-intermediario
+│   ├── criterios_avaliacao.md
+│   ├── casos_teste.json             # 12 casos + gabarito
+│   ├── casos_validacao_externa.json # 6 casos novos (a executar)
+│   ├── prompts/                     # v1, v2, v3
+│   ├── resultados/                  # saidas_v1..v3.json + scores.csv
+│   └── analise_resultados.md
 ├── 03-avancado/                     # tag p1-avancado (acrescenta)
 ├── scripts/
+│   ├── calcular_metricas.py
+│   └── baseline_palavras_chave.py
 └── docs/
 ```
 
@@ -39,13 +47,23 @@ _A estrutura é atualizada a cada nível._
 | Tag | Conteúdo |
 |-----|----------|
 | `p1-basico` | Decomposição da proposta, análise de funcionalidades, prompt v1 |
-| `p1-intermediario` | _(a ser criada)_ |
+| `p1-intermediario` | Critérios, 12 casos, prompts v1–v3, resultados, baseline sem IA |
 | `p1-avancado` | _(a ser criada)_ |
 
 ## Ferramentas utilizadas
 
 - Claude (Sonnet 5.5) em interface de chat, para apoio ao desenvolvimento e execução dos prompts.
 - Git/GitHub para controle de versão.
+
+## Como reproduzir os testes
+
+1. Abra [`02-intermediario/prompts/`](02-intermediario/prompts/) e copie o texto do prompt.
+2. Para cada caso de [`casos_teste.json`](02-intermediario/casos_teste.json), substitua `{{MENSAGEM}}` pela mensagem e execute em uma interface de IA (uma conversa nova por caso).
+3. Salve as saídas em `02-intermediario/resultados/saidas_vN.json` e avalie com os critérios de [`criterios_avaliacao.md`](02-intermediario/criterios_avaliacao.md), preenchendo `scores.csv`.
+4. Rode `python3 scripts/calcular_metricas.py` (confere K1, K2, K3 e K8 automaticamente).
+5. Rode `python3 scripts/baseline_palavras_chave.py` e, com o argumento `02-intermediario/casos_validacao_externa.json`, o conjunto externo.
+
+Observação: as saídas incluídas foram geradas pelo Claude em chat (uma execução por caso). Execuções repetidas podem variar.
 
 ## Privacidade
 

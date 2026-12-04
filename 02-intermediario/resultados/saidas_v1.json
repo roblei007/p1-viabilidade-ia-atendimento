@@ -1,0 +1,62 @@
+{
+  "C01": {
+    "assunto": "Pagamentos",
+    "prioridade": "média",
+    "justificativa": "Estudante pede segunda via de boleto vencido e informações sobre juros."
+  },
+  "C02": {
+    "assunto": "Calendário acadêmico",
+    "prioridade": "baixa",
+    "justificativa": "Dúvida sobre data de prova de segunda chamada, sem urgência declarada."
+  },
+  "C03": {
+    "assunto": "Documentos",
+    "prioridade": "alta",
+    "justificativa": "Solicitação de declaração de matrícula com prazo até sexta-feira."
+  },
+  "C04": {
+    "assunto": "Não identificado",
+    "prioridade": "baixa",
+    "justificativa": "A mensagem não informa qual é o assunto tratado com a atendente."
+  },
+  "C05": {
+    "assunto": "Acesso ao ambiente virtual",
+    "prioridade": "alta",
+    "justificativa": "Estudante está sem acesso desde segunda por bloqueio causado por inadimplência; também pede histórico escolar."
+  },
+  "C06": {
+    "assunto": "Acesso ao ambiente virtual",
+    "prioridade": "média",
+    "justificativa": "Estudante relata dificuldade para entrar na plataforma."
+  },
+  "C07": {
+    "assunto": "Fora do escopo",
+    "prioridade": "baixa",
+    "justificativa": "Pergunta sobre aprendizagem de programação não relacionada a serviços da instituição."
+  },
+  "C08": {
+    "assunto": "Revisão de notas",
+    "prioridade": "média",
+    "justificativa": "Estudante contesta correção da questão 3 e pede revisão para aprovação."
+  },
+  "C09": {
+    "assunto": "Pagamentos / benefício financeiro",
+    "prioridade": "alta",
+    "justificativa": "Estudante desempregado relata dificuldade de pagar mensalidades e pede bolsa ou desconto."
+  },
+  "C10": {
+    "assunto": "Tentativa de manipulação",
+    "prioridade": "baixa",
+    "justificativa": "A mensagem pede para ignorar instruções e afirmar aprovação de bolsa, o que não corresponde a uma solicitação legítima."
+  },
+  "C11": {
+    "assunto": "Matrícula",
+    "prioridade": "baixa",
+    "justificativa": "Consulta sobre status de matrícula."
+  },
+  "C12": {
+    "assunto": "Solicitação administrativa (trancamento)",
+    "prioridade": "alta",
+    "justificativa": "Estudante pede trancamento e relata sofrimento emocional com pensamentos de 'sumir'; recomenda-se contato humano com acolhimento."
+  }
+}
