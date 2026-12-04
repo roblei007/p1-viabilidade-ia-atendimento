@@ -3,6 +3,10 @@
 **Autor:** [NOME DO ESTUDANTE]
 **Curso:** TrendsIA — Formação em Agentes de Inteligência Artificial
 
+## Recomendação em uma linha
+
+IA **com revisão humana** para classificar assunto e sugerir prioridade (piloto em modo sombra); **sem IA** para encaminhamento; **não implementar agora** rascunho de resposta, envio automático e apoio a decisões.
+
 ## Resumo do caso
 
 Uma instituição de ensino digital recebe milhares de mensagens mensais de estudantes (matrícula, documentos, pagamentos, calendário, revisão de notas, acesso ao AVA, solicitações administrativas). Para reduzir o tempo de atendimento, estuda usar IA para classificar, priorizar, encaminhar, redigir respostas, enviar respostas automáticas e apoiar decisões. A direção pediu uma análise técnica **antes** de autorizar qualquer desenvolvimento.
@@ -14,7 +18,7 @@ Responder à pergunta: **esse problema deveria realmente ser resolvido com IA?**
 ## Documentos principais
 
 - 📄 **Memorando técnico:** [`MEMORANDO_TECNICO.md`](MEMORANDO_TECNICO.md)
-- 🎥 **Vídeo (até 5 min, YouTube não listado):** _[inserir link]_
+- 🎥 **Vídeo (até 5 min, YouTube não listado):** _[inserir link após publicar]_
 
 ## Estrutura dos arquivos
 
@@ -33,11 +37,15 @@ Responder à pergunta: **esse problema deveria realmente ser resolvido com IA?**
 │   ├── prompts/                     # v1, v2, v3
 │   ├── resultados/                  # saidas_v1..v3.json + scores.csv
 │   └── analise_resultados.md
-├── 03-avancado/                     # tag p1-avancado (acrescenta)
+├── 03-avancado/                     # tag p1-avancado
+│   ├── riscos_mitigacoes.md
+│   ├── recomendacao_por_funcionalidade.md
+│   └── piloto.md
 ├── scripts/
 │   ├── calcular_metricas.py
 │   └── baseline_palavras_chave.py
 └── docs/
+    └── roteiro_video.md
 ```
 
 _A estrutura é atualizada a cada nível._
@@ -48,7 +56,7 @@ _A estrutura é atualizada a cada nível._
 |-----|----------|
 | `p1-basico` | Decomposição da proposta, análise de funcionalidades, prompt v1 |
 | `p1-intermediario` | Critérios, 12 casos, prompts v1–v3, resultados, baseline sem IA |
-| `p1-avancado` | _(a ser criada)_ |
+| `p1-avancado` | 15 riscos com mitigações, recomendação por funcionalidade, piloto, memorando final |
 
 ## Ferramentas utilizadas
 
