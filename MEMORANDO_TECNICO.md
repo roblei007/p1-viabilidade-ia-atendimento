@@ -1,6 +1,6 @@
 # Memorando técnico — Viabilidade do uso de IA no atendimento a estudantes
 
-**Autor:** [NOME DO ESTUDANTE]
+**Autor:** Roberto Alves Leite
 **Projeto:** P1 — Análise de viabilidade para um caso real (TrendsIA — Formação em Agentes de Inteligência Artificial)
 **Destinatário:** Direção da instituição de ensino digital
 
@@ -193,11 +193,11 @@ Riscos éticos, legais e operacionais, cada um com controle concreto e responsá
 
 | Ferramenta | Tarefa delegada | Resultado aproveitado | Correções ou adaptações | Forma de verificação |
 |---|---|---|---|---|
-| Claude (Sonnet 5.5) | Estrutura do repositório, decomposição da proposta, análise de F1 a F6 | Tabelas de decomposição e análise de F1, F3, F4 e F6 | **[PREENCHER: o que você alterou, cortou ou rejeitou]** | **[PREENCHER]** |
-| Claude (Sonnet 5.5) | Redação dos prompts v1, v2 e v3 e dos 12 casos com gabarito | Os três prompts e o conjunto de casos | **[PREENCHER]** | Critérios e gabarito escritos antes de avaliar; conferência por script (`calcular_metricas.py`), que **encontrou 3 notas minhas lenientes** em K2 na v1, corrigidas |
-| Claude (Sonnet 5.5) | Execução dos prompts nos casos (uma execução por caso) | Saídas em `saidas_v1..v3.json` | **[PREENCHER: se você reexecutou os casos e o que mudou]** | Reexecução pelo autor em sua conta: **[PREENCHER]** |
-| Claude (Sonnet 5.5) | Baseline de palavras-chave e script de métricas | Código executado de fato; resultados 11/12 e 3/6 | **[PREENCHER]** | Execução local dos scripts |
-| Claude (Sonnet 5.5) | Riscos, mitigações, recomendação e piloto | Tabelas de riscos e do piloto | **[PREENCHER: limites numéricos que você calibrou]** | Revisão pelo autor; validação jurídica da LGPD pendente com o DPO |
+| Claude (Sonnet 5.5) | Estrutura do repositório, decomposição da proposta, análise de F1 a F6 | Tabelas de decomposição e análise de F1, F3, F4 e F6 | Mantive a análise diferenciada por funcionalidade e rejeitei a recomendação de decisões automáticas em F6. Revisei a conclusão para explicitar que os resultados positivos da v3 são otimistas até a validação externa. | Conferência crítica do texto, dos resultados e das conclusões contra o enunciado e os critérios |
+| Claude (Sonnet 5.5) | Redação dos prompts v1, v2 e v3 e dos 12 casos com gabarito | Os três prompts e o conjunto de casos | Mantive os casos antes dos testes e corrigi a avaliação de K2 que havia considerado rótulos livres como aceitáveis em três resultados da v1. Não alterei os casos para confirmar uma conclusão. | Critérios e gabarito escritos antes da avaliação; conferência por script (`calcular_metricas.py`) |
+| Claude (Sonnet 5.5) | Execução dos prompts nos casos (uma execução por caso) | Saídas em `saidas_v1..v3.json` | Mantive as saídas originais como evidência preliminar e não as substituí sem uma reexecução própria. Os números das versões não foram tratados como definitivos. | Reexecução pelo autor ainda pendente |
+| Claude (Sonnet 5.5) | Baseline de palavras-chave e script de métricas | Código executado de fato; resultados 11/12 e 3/6 | Mantive a implementação simples e a limitação declarada de que o baseline foi escrito com conhecimento dos casos internos. | Execução local dos scripts e conferência dos resultados |
+| Claude (Sonnet 5.5) | Riscos, mitigações, recomendação e piloto | Tabelas de riscos e do piloto | Revisei os limites e mantive-os como propostas de piloto, não como aprovação operacional. Os valores precisam ser confirmados com dados reais e com o DPO. | Revisão pelo autor; validação jurídica da LGPD pendente com o DPO |
 
 > **Declaração de transparência:** as saídas dos prompts incluídas neste repositório foram geradas pelo próprio assistente de IA em chat, em uma execução por caso. Elas devem ser reexecutadas e conferidas pelo autor antes de serem tratadas como evidência definitiva.
 
@@ -205,7 +205,7 @@ Riscos éticos, legais e operacionais, cada um com controle concreto e responsá
 
 ## 11. Reflexão final
 
-**[PREENCHER NO FINAL, com suas palavras: principal aprendizado, maior dificuldade e o que ainda precisa melhorar.]**
+O principal aprendizado foi que um modelo pode interpretar corretamente o assunto de uma mensagem e, ao mesmo tempo, afirmar suposições como fatos ou perder limites de decisão e risco humano. A maior dificuldade foi transformar resultados variados em critérios verificáveis sem ajustar os casos depois das falhas. O projeto ainda precisa ser aprimorado pela reexecução própria dos prompts, pela validação do conjunto externo, pela gravação do vídeo e pela aprovação formal do DPO antes de qualquer piloto.
 
 ---
 

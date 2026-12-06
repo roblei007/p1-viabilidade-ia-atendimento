@@ -1,6 +1,6 @@
 # P1 — Análise de viabilidade de IA no atendimento de uma instituição de ensino digital
 
-**Autor:** [NOME DO ESTUDANTE]
+**Autor:** Roberto Alves Leite
 **Curso:** TrendsIA — Formação em Agentes de Inteligência Artificial
 
 ## Recomendação em uma linha

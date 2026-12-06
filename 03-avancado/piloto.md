@@ -2,7 +2,7 @@
 
 **Há uma funcionalidade que justifica um piloto de baixo risco: F1 (classificação por assunto) com F2 (prioridade) apenas como sugestão, em modo sombra.** Não se recomenda piloto de F4, F5 ou F6 nas condições atuais.
 
-> Os limites numéricos abaixo são **propostas iniciais** e devem ser calibrados com a equipe e o DPO antes do início.
+> Os limites numéricos abaixo foram revisados pelo autor e mantidos como **propostas iniciais**. Eles devem ser calibrados com dados reais da instituição e aprovados pela equipe responsável e pelo DPO antes do início.
 
 ## Condições prévias (portões antes de começar)
 
