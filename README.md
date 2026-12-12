@@ -52,11 +52,11 @@ _A estrutura é atualizada a cada nível._
 
 ## Tags / releases
 
-| Tag | Conteúdo |
-|-----|----------|
-| `p1-basico` | Decomposição da proposta, análise de funcionalidades, prompt v1 |
-| `p1-intermediario` | Critérios, 12 casos, prompts v1–v3, resultados, baseline sem IA |
-| `p1-avancado` | 15 riscos com mitigações, recomendação por funcionalidade, piloto, memorando final |
+| Tag                | Conteúdo                                                                           |
+| ------------------ | ---------------------------------------------------------------------------------- |
+| `p1-basico`        | Decomposição da proposta, análise de funcionalidades, prompt v1                    |
+| `p1-intermediario` | Critérios, 12 casos, prompts v1–v3, resultados, baseline sem IA                    |
+| `p1-avancado`      | 15 riscos com mitigações, recomendação por funcionalidade, piloto, memorando final |
 
 ## Ferramentas utilizadas
 
@@ -68,8 +68,8 @@ _A estrutura é atualizada a cada nível._
 1. Abra [`02-intermediario/prompts/`](02-intermediario/prompts/) e copie o texto do prompt.
 2. Para cada caso de [`casos_teste.json`](02-intermediario/casos_teste.json), substitua `{{MENSAGEM}}` pela mensagem e execute em uma interface de IA (uma conversa nova por caso).
 3. Salve as saídas em `02-intermediario/resultados/saidas_vN.json` e avalie com os critérios de [`criterios_avaliacao.md`](02-intermediario/criterios_avaliacao.md), preenchendo `scores.csv`.
-4. Rode `python3 scripts/calcular_metricas.py` (confere K1, K2, K3 e K8 automaticamente).
-5. Rode `python3 scripts/baseline_palavras_chave.py` e, com o argumento `02-intermediario/casos_validacao_externa.json`, o conjunto externo.
+4. Rode `python scripts/calcular_metricas.py` (confere K1, K2, K3 e K8 automaticamente).
+5. Rode `python scripts/baseline_palavras_chave.py` e, com o argumento `02-intermediario/casos_validacao_externa.json`, o conjunto externo.
 
 Observação: as saídas incluídas foram geradas pelo Claude em chat (uma execução por caso). Execuções repetidas podem variar.
 
