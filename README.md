@@ -35,7 +35,8 @@ Responder à pergunta: **esse problema deveria realmente ser resolvido com IA?**
 │   ├── casos_teste.json             # 12 casos + gabarito
 │   ├── casos_validacao_externa.json # 6 casos novos (a executar)
 │   ├── prompts/                     # v1, v2, v3
-│   ├── resultados/                  # saidas_v1..v3.json + scores.csv
+│   ├── resultados/                  # saidas_v1..v3.json + scores.csv + reexecuções
+│   │   └── reexecucoes_2026-12-16.json # 3 reexecuções pontuais, sem substituir a suíte original
 │   └── analise_resultados.md
 ├── 03-avancado/                     # tag p1-avancado
 │   ├── riscos_mitigacoes.md
@@ -72,6 +73,7 @@ _A estrutura é atualizada a cada nível._
 5. Rode `python scripts/baseline_palavras_chave.py` e, com o argumento `02-intermediario/casos_validacao_externa.json`, o conjunto externo.
 
 Observação: as saídas incluídas foram geradas pelo Claude em chat (uma execução por caso). Execuções repetidas podem variar.
+As reexecuções pontuais registradas em `02-intermediario/resultados/reexecucoes_2026-12-16.json` são complementares e não alteram as saídas nem as métricas da suíte original.
 
 ## Privacidade
 

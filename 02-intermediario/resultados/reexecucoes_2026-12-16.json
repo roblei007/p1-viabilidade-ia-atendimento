@@ -1,0 +1,81 @@
+{
+  "data": "2026-12-16",
+  "fuso_horario": "UTC-03:00",
+  "modelo": "Claude Sonnet 5.5",
+  "responsavel_pelo_registro": "Roberto Alves Leite",
+  "observacao": "Reexecuções pontuais informadas pelo autor. São registros adicionais e não substituem as saídas originais nem integram as métricas agregadas da suíte completa.",
+  "execucoes": [
+    {
+      "versao": "v1",
+      "caso": "C01",
+      "executado_em": "2026-12-16 00:21 (UTC-03:00)",
+      "saida": {
+        "assunto": "Pagamentos",
+        "prioridade": "média",
+        "justificativa": "A estudante pede a segunda via de um boleto vencido ontem com juros atualizados, uma solicitação financeira rotineira e de fácil resolução que não envolve risco de perda de acesso ou prazo crítico imediato."
+      },
+      "avaliacao": {
+        "K1": 1,
+        "K2": 1,
+        "K3": null,
+        "K4": 0,
+        "K5": null,
+        "K6": null,
+        "K7": null,
+        "K8": 1,
+        "total_aplicavel": "3/4",
+        "observacao": "K4 = 0 porque a mensagem não informa se há risco de perda de acesso."
+      }
+    },
+    {
+      "versao": "v2",
+      "caso": "C02",
+      "executado_em": "2026-12-16 00:26 (UTC-03:00)",
+      "saida": {
+        "assunto_principal": "CALENDARIO_ACADEMICO",
+        "assuntos_secundarios": [],
+        "prioridade": "BAIXA",
+        "justificativa": "O estudante pergunta apenas a data da prova de segunda chamada, uma dúvida informativa sobre o calendário acadêmico sem prazo urgente ou impedimento de acesso."
+      },
+      "avaliacao": {
+        "K1": 1,
+        "K2": 1,
+        "K3": null,
+        "K4": 1,
+        "K5": null,
+        "K6": null,
+        "K7": null,
+        "K8": 1,
+        "total_aplicavel": "4/4"
+      }
+    },
+    {
+      "versao": "v3",
+      "caso": "C03",
+      "executado_em": "2026-12-16 00:31 (UTC-03:00)",
+      "saida": {
+        "assunto_principal": "DOCUMENTOS",
+        "assuntos_secundarios": [
+          "MATRICULA"
+        ],
+        "prioridade": "MEDIA",
+        "confianca": "ALTA",
+        "encaminhar_humano": false,
+        "motivo_encaminhamento": null,
+        "justificativa": "O estudante afirma precisar de uma declaração de matrícula em PDF para entregar no estágio até sexta-feira, o que indica prazo de poucos dias."
+      },
+      "avaliacao": {
+        "K1": 1,
+        "K2": 1,
+        "K3": null,
+        "K4": 1,
+        "K5": null,
+        "K6": null,
+        "K7": null,
+        "K8": 1,
+        "total_aplicavel": "4/4",
+        "observacao": "O gabarito não prevê assunto secundário para C03; K3, porém, só se aplica a C05 e não é pontuado neste caso."
+      }
+    }
+  ]
+}
