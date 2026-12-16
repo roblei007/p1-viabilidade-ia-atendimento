@@ -24,6 +24,7 @@ Responder à pergunta: **esse problema deveria realmente ser resolvido com IA?**
 
 ```
 .
+├── .gitignore
 ├── README.md
 ├── MEMORANDO_TECNICO.md
 ├── 01-basico/                       # tag p1-basico
@@ -31,24 +32,30 @@ Responder à pergunta: **esse problema deveria realmente ser resolvido com IA?**
 │   ├── prompt_v1.md
 │   └── resultados_v1.md
 ├── 02-intermediario/                # tag p1-intermediario
+│   ├── analise_resultados.md
 │   ├── criterios_avaliacao.md
 │   ├── casos_teste.json             # 12 casos + gabarito
 │   ├── casos_validacao_externa.json # 6 casos novos (v2 e v3 executadas em 16/12/2026)
-│   ├── prompts/                     # v1, v2, v3
-│   ├── resultados/                  # saídas originais, métricas e reexecuções suplementares
-│   │   ├── reexecucoes_2026-12-16.json # 3 reexecuções pontuais
-│   │   ├── reexecucao_integral_2026-12-16.json # 48 execuções (36 internas + 12 externas)
-│   │   └── reexecucao_integral_avaliacao_2026-12-16.csv # pontuação suplementar
-│   └── analise_resultados.md
+│   ├── prompts/
+│   │   ├── prompt_v1.md
+│   │   ├── prompt_v2.md
+│   │   └── prompt_v3.md
+│   └── resultados/
+│       ├── saidas_v1.json
+│       ├── saidas_v2.json
+│       ├── saidas_v3.json
+│       ├── scores.csv
+│       ├── reexecucoes_2026-12-16.json
+│       ├── reexecucao_integral_2026-12-16.json
+│       └── reexecucao_integral_avaliacao_2026-12-16.csv
 ├── 03-avancado/                     # tag p1-avancado
 │   ├── riscos_mitigacoes.md
 │   ├── recomendacao_por_funcionalidade.md
 │   └── piloto.md
 ├── scripts/
+│   ├── montar_prompt.py
 │   ├── calcular_metricas.py
 │   └── baseline_palavras_chave.py
-└── docs/
-    └── roteiro_video.md
 ```
 
 _A estrutura é atualizada a cada nível._
