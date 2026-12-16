@@ -33,10 +33,12 @@ Responder à pergunta: **esse problema deveria realmente ser resolvido com IA?**
 ├── 02-intermediario/                # tag p1-intermediario
 │   ├── criterios_avaliacao.md
 │   ├── casos_teste.json             # 12 casos + gabarito
-│   ├── casos_validacao_externa.json # 6 casos novos (a executar)
+│   ├── casos_validacao_externa.json # 6 casos novos (v2 e v3 executadas em 16/12/2026)
 │   ├── prompts/                     # v1, v2, v3
-│   ├── resultados/                  # saidas_v1..v3.json + scores.csv + reexecuções
-│   │   └── reexecucoes_2026-12-16.json # 3 reexecuções pontuais, sem substituir a suíte original
+│   ├── resultados/                  # saídas originais, métricas e reexecuções suplementares
+│   │   ├── reexecucoes_2026-12-16.json # 3 reexecuções pontuais
+│   │   ├── reexecucao_integral_2026-12-16.json # 48 execuções (36 internas + 12 externas)
+│   │   └── reexecucao_integral_avaliacao_2026-12-16.csv # pontuação suplementar
 │   └── analise_resultados.md
 ├── 03-avancado/                     # tag p1-avancado
 │   ├── riscos_mitigacoes.md
@@ -70,10 +72,12 @@ _A estrutura é atualizada a cada nível._
 2. Para cada caso de [`casos_teste.json`](02-intermediario/casos_teste.json), substitua `{{MENSAGEM}}` pela mensagem e execute em uma interface de IA (uma conversa nova por caso).
 3. Salve as saídas em `02-intermediario/resultados/saidas_vN.json` e avalie com os critérios de [`criterios_avaliacao.md`](02-intermediario/criterios_avaliacao.md), preenchendo `scores.csv`.
 4. Rode `python scripts/calcular_metricas.py` (confere K1, K2, K3 e K8 automaticamente).
-5. Rode `python scripts/baseline_palavras_chave.py` e, com o argumento `02-intermediario/casos_validacao_externa.json`, o conjunto externo.
+5. Rode `python scripts/baseline_palavras_chave.py` e, com o argumento `02-intermediario/casos_validacao_externa.json`, o baseline no conjunto externo.
 
 Observação: as saídas incluídas foram geradas pelo Claude em chat (uma execução por caso). Execuções repetidas podem variar.
-As reexecuções pontuais registradas em `02-intermediario/resultados/reexecucoes_2026-12-16.json` são complementares e não alteram as saídas nem as métricas da suíte original.
+As reexecuções pontuais e a reexecução integral registradas em `02-intermediario/resultados/` são complementares: não alteram as saídas nem as métricas da suíte original. A execução integral usou Claude Sonnet 5.5 Medium em 36 casos internos (C01–C12, v1–v3) e 12 externos (H01–H06, v2–v3), cada um em conversa nova. A avaliação suplementar está no CSV correspondente.
+
+Na reexecução integral, 15 respostas foram confirmadas pelo botão Copiar do Claude. Nas outras 33, a validação estrutural normalizou apenas as aspas curvas da interface para verificar o JSON; o texto renderizado original foi preservado e não se afirma que essas 33 cópias brutas tenham sido verificadas. A pontuação externa é uma extensão exploratória definida após a execução, não uma rubrica pré-registrada.
 
 ## Privacidade
 

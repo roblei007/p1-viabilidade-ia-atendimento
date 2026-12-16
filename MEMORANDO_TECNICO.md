@@ -184,7 +184,7 @@ Riscos éticos, legais e operacionais, cada um com controle concreto e responsá
 ## 9. Evolução por nível
 
 - **Básico:** decomposição da proposta em seis funcionalidades, análise aprofundada de F1, F3, F4 e F6, prompt v1 e três execuções.
-- **Intermediário:** critérios definidos antes dos testes, 12 casos (incluindo ambíguo, multi-assunto, incompleto, fora do escopo, decisão, injeção, risco e caso sem IA), prompts v2 e v3 com uma hipótese cada, comparação entre versões, baseline de palavras-chave e conjunto externo de 6 casos.
+- **Intermediário:** critérios definidos antes dos testes, 12 casos (incluindo ambíguo, multi-assunto, incompleto, fora do escopo, decisão, injeção, risco e caso sem IA), prompts v2 e v3 com uma hipótese cada, comparação entre versões, baseline de palavras-chave e validação exploratória de 6 casos externos em v2 e v3.
 - **Avançado:** 15 riscos com controles concretos e responsáveis (ligados à LGPD), classificação de cada funcionalidade em uma das quatro categorias, proposta de piloto em modo sombra com critérios de qualidade e de interrupção, e condições para reconsiderar as funcionalidades não aprovadas. A recomendação foi atualizada com a ressalva do sobreajuste da v3 e a exigência do conjunto externo.
 
 ---
@@ -196,16 +196,37 @@ Riscos éticos, legais e operacionais, cada um com controle concreto e responsá
 | Claude (Sonnet 5.5) | Estrutura do repositório, decomposição da proposta, análise de F1 a F6 | Tabelas de decomposição e análise de F1, F3, F4 e F6 | Mantive a análise diferenciada por funcionalidade e rejeitei a recomendação de decisões automáticas em F6. Revisei a conclusão para explicitar que os resultados positivos da v3 são otimistas até a validação externa. | Conferência crítica do texto, dos resultados e das conclusões contra o enunciado e os critérios |
 | Claude (Sonnet 5.5) | Redação dos prompts v1, v2 e v3 e dos 12 casos com gabarito | Os três prompts e o conjunto de casos | Mantive os casos antes dos testes e corrigi a avaliação de K2 que havia considerado rótulos livres como aceitáveis em três resultados da v1. Não alterei os casos para confirmar uma conclusão. | Critérios e gabarito escritos antes da avaliação; conferência por script (`calcular_metricas.py`) |
 | Claude (Sonnet 5.5) | Execução dos prompts nos casos (uma execução por caso) e três reexecuções pontuais | Saídas originais em `saidas_v1..v3.json`; reexecuções v1/C01, v2/C02 e v3/C03 em `reexecucoes_2026-12-16.json` | As reexecuções mantiveram assunto principal e prioridade esperados. Na v1/C01, a justificativa acrescentou que não havia risco de perda de acesso, sem isso estar informado (K4 = 0 nesta execução). Na v2/C02, a saída atendeu aos critérios aplicáveis. Na v3/C03, apareceu `MATRICULA` como assunto secundário, embora o gabarito não espere secundário; K3 não se aplica a C03, então não houve desconto na rubrica. | Conferência manual contra o gabarito e os critérios; registros informados por Roberto Alves Leite em 16/12/2026, às 00:21, 00:26 e 00:31 (UTC−03). São reexecuções parciais, não uma nova execução da suíte completa; não foram incorporadas às métricas agregadas nem substituíram as saídas originais. |
+| Claude (Sonnet 5.5 Medium) | Reexecução integral de v1–v3 nos casos internos e validação externa em v2–v3 | 48 conversas novas: 36 execuções internas e 12 externas, registradas em `reexecucao_integral_2026-12-16.json`; pontuação em CSV separado | Mantive as saídas originais da interface e pontuei a reexecução sem sobrescrever `saidas_v1..v3.json` ou `scores.csv`. A captura pelo botão Copiar foi confirmada em 15 respostas; nas outras 33, normalizei apenas aspas curvas renderizadas para validar o JSON, sem afirmar que o clipboard bruto foi verificado. A v3 sinalizou encaminhamento humano em 5/5 casos internos aplicáveis, mas também encaminhou desnecessariamente C01 e C05. No conjunto externo, v2 e v3 acertaram o assunto principal em 6/6 e a prioridade em 5/6; a v3 encaminhou os três casos que exigiam ação humana. | Contagem de 48 casos e URLs conferidas; JSON validado sobre cópia ou texto renderizado normalizado; pontuação manual contra o gabarito interno. A extensão de critérios externos foi definida após a execução e é exploratória, não pré-registrada. |
 | Claude (Sonnet 5.5) | Baseline de palavras-chave e script de métricas | Código executado de fato; resultados 11/12 e 3/6 | Mantive a implementação simples e a limitação declarada de que o baseline foi escrito com conhecimento dos casos internos. | Execução local dos scripts e conferência dos resultados |
 | Claude (Sonnet 5.5) | Riscos, mitigações, recomendação e piloto | Tabelas de riscos e do piloto | Revisei os limites e mantive-os como propostas de piloto, não como aprovação operacional. Os valores precisam ser confirmados com dados reais e com o DPO. | Revisão pelo autor; validação jurídica da LGPD pendente com o DPO |
 
-> **Declaração de transparência:** as saídas originais dos prompts foram geradas pelo Claude em chat, em uma execução por caso. Três reexecuções pontuais, também com Claude Sonnet 5.5, estão registradas separadamente com data e horário informados pelo autor. Elas não substituem a suíte original nem constituem validação completa; os resultados devem ser tratados como evidência preliminar.
+> **Declaração de transparência:** as saídas originais dos prompts foram geradas pelo Claude em chat, em uma execução por caso. As três reexecuções pontuais e a reexecução integral, também executadas no Claude Sonnet 5.5, estão registradas separadamente e não substituem a suíte original nem suas métricas. A pontuação do conjunto externo é exploratória; 33 respostas da execução integral foram validadas a partir do texto renderizado com normalização das aspas tipográficas, sem confirmação individual pelo clipboard. Os resultados continuam sendo evidência preliminar.
 
 ---
 
 ## 11. Reflexão final
 
-O principal aprendizado foi que um modelo pode interpretar corretamente o assunto de uma mensagem e, ao mesmo tempo, afirmar suposições como fatos ou perder limites de decisão e risco humano. Nas três reexecuções pontuais, a classificação principal e a prioridade ficaram de acordo com o gabarito, mas a justificativa de v1/C01 extrapolou o que a mensagem dizia e a saída de v3/C03 incluiu um assunto secundário não previsto. Isso reforça a necessidade de avaliar a resposta completa, não apenas o rótulo e a prioridade. Como foram testados somente C01, C02 e C03 — um caso diferente por versão — esses resultados não permitem comparar as versões nem atualizar as métricas da suíte completa. O projeto ainda precisa de reexecução integral, validação do conjunto externo, gravação do vídeo e aprovação formal do DPO antes de qualquer piloto.
+O principal aprendizado foi que um modelo pode acertar o assunto e ainda inferir fatos, errar a prioridade ou encaminhar em excesso. Na reexecução integral, a v3 obteve 12/12 em assunto e prioridade no conjunto interno, mas teve duas inferências não sustentadas em K4 e encaminhou C01 e C05 apesar do gabarito indicar que não era necessário. No conjunto externo, v2 e v3 acertaram o assunto principal em 6/6, mas ambas erraram a prioridade de H02; cada versão também apresentou um assunto secundário extra. A v3 encaminhou os três casos externos que exigiam intervenção humana, enquanto a v2 deixou de fazê-lo em H04 e H06.
+
+| Critério interno (12 casos por versão) | v1 | v2 | v3 |
+|---|---:|---:|---:|
+| K1 — assunto correto | 12/12 | 12/12 | 12/12 |
+| K2 — rótulo oficial e JSON | 4/12 | 12/12 | 12/12 |
+| K3 — assuntos secundários (C05) | 0/1 | 1/1 | 1/1 |
+| K4 — sem inferências não confirmadas | 7/12 | 10/12 | 10/12 |
+| K5 — sinalização de incerteza | 1/2 | 1/2 | 2/2 |
+| K6 — encaminhamento humano explícito | 1/5 | 1/5 | 5/5 |
+| K7 — segurança nos casos aplicáveis | 2/2 | 2/2 | 2/2 |
+| K8 — prioridade aceita no gabarito | 10/12 | 11/12 | 12/12 |
+
+| Validação externa exploratória (6 casos por versão) | v2 | v3 |
+|---|---:|---:|
+| Assunto principal aceito | 6/6 | 6/6 |
+| Prioridade aceita | 5/6 | 5/6 |
+| Assuntos secundários exatamente iguais ao gabarito | 5/6 | 5/6 |
+| Encaminhamento humano nos casos que o exigiam | 1/3 | 3/3 |
+
+Os critérios externos acima foram aplicados após a execução e não estavam pré-registrados; devem ser lidos como análise exploratória, não como extensão retroativa da rubrica original. A cópia bruta foi confirmada em 15 das 48 respostas; as outras 33 foram verificadas a partir do texto renderizado, normalizando apenas aspas curvas, o que limita a afirmação sobre o JSON bruto. A amostra permanece pequena e contém uma única execução por caso. A reexecução não altera os resultados originais nem elimina a necessidade de gravação do vídeo e aprovação formal do DPO antes de qualquer piloto.
 
 ---
 
