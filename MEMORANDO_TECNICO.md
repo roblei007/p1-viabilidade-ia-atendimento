@@ -3,8 +3,6 @@
 **Autor:** Roberto Alves Leite
 **Projeto:** P1 — Análise de viabilidade para um caso real (TrendsIA — Formação em Agentes de Inteligência Artificial)
 **Destinatário:** Direção da instituição de ensino digital
-**Entrega avançada revisada em:** 20/12/2026
-
 ---
 
 ## 1. Resumo executivo

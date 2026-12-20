@@ -2,7 +2,6 @@
 
 **Autor:** Roberto Alves Leite
 **Curso:** TrendsIA — Formação em Agentes de Inteligência Artificial
-**Entrega avançada revisada em:** 20/12/2026
 
 ## Recomendação em uma linha
 
