@@ -6,7 +6,7 @@
 
 ## Condições prévias (portões antes de começar)
 
-1. **Executar o conjunto externo** ([`casos_validacao_externa.json`](../02-intermediario/casos_validacao_externa.json)) nas versões v2 e v3 e registrar os resultados. Se a v3 não atender aos critérios abaixo nesses casos novos, ajustar o prompt e testar com um terceiro conjunto, sem reaproveitar os mesmos casos.
+1. **Validar em um conjunto independente antes do piloto.** O conjunto externo ([`casos_validacao_externa.json`](../02-intermediario/casos_validacao_externa.json)) já foi executado em v2 e v3 na reexecução suplementar de 16/12/2026; os resultados estão em [`analise_resultados.md`](../02-intermediario/analise_resultados.md) e são exploratórios, pois os critérios externos foram definidos após a execução. Definir os critérios previamente e usar casos novos, sem reaproveitar os já avaliados; se a v3 não atender, ajustar o prompt e repetir em outro conjunto independente.
 2. **RIPD** (relatório de impacto) e aprovação do DPO.
 3. **Contrato com o provedor**: sem treino com os dados, retenção máxima de 30 dias, subprocessadores listados, base para transferência internacional.
 4. **Anonimização testada**: 0 vazamentos em 100 mensagens sintéticas (R1).

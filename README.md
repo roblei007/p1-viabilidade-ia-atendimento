@@ -2,6 +2,7 @@
 
 **Autor:** Roberto Alves Leite
 **Curso:** TrendsIA — Formação em Agentes de Inteligência Artificial
+**Entrega avançada revisada em:** 20/12/2026
 
 ## Recomendação em uma linha
 
@@ -18,7 +19,7 @@ Responder à pergunta: **esse problema deveria realmente ser resolvido com IA?**
 ## Documentos principais
 
 - 📄 **Memorando técnico:** [`MEMORANDO_TECNICO.md`](MEMORANDO_TECNICO.md)
-- 🎥 **Vídeo (até 5 min, YouTube não listado):** _[inserir link após publicar]_
+- 🎥 **Vídeo (até 5 min, YouTube não listado):** [assistir ao vídeo](https://youtu.be/vvlw4lw5rYw)
 
 ## Estrutura dos arquivos
 
